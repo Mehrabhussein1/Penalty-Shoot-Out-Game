@@ -58,14 +58,6 @@ python main.py
 
 Then follow the on-screen prompts to play!
 
-## 📊 Sample Teams
-
-### International Teams:
-Portugal, Argentina, Spain, Germany, France, Netherlands, Italy, England, Brazil, Uruguay, Belgium, Croatia, Denmark, Switzerland, Sweden, Mexico, Colombia
-
-### Club Teams:
-Real Madrid, Barcelona, Manchester United, Liverpool, Bayern Munich, Juventus, Paris Saint-Germain, Chelsea, Manchester City, AC Milan, Inter Milan, Arsenal, Tottenham Hotspur, Ajax, Porto, Benfica, Atletico Madrid, Borussia Dortmund, RB Leipzig, AS Roma, Napoli, Lazio
-
 ## 🎨 Color Scheme
 
 The game uses ANSI color codes for a vibrant terminal experience:
@@ -76,19 +68,6 @@ The game uses ANSI color codes for a vibrant terminal experience:
 - **Cyan** (`\033[96m`) - Highlights (team selection, scores)
 - **Magenta** (`\033[95m`) - Headers (match titles, round numbers)
 
-## 📝 Code Structure
-
-- `intro()` - Displays welcome message and game instructions
-- `select_team_type()` - Lets player choose between international or club teams
-- `select_team()` - Player enters team name and computer gets random opponent
-- `cointoss()` - Simulates coin toss for determining shooting order
-- `penalty_shootout()` - Main 5-round penalty shootout logic
-- `user_shoot()` - Handles player's penalty kick
-- `computer_shoot()` - Handles computer's penalty kick and player's save attempt
-- `sudden_death()` - Overtime rounds if game is tied
-- `check_early_win()` - Detects if game is already decided
-- `play_again()` - Asks if player wants to play another match
-- `start()` - Main game loop that ties everything together
 
 ## 🤖 Acknowledgments
 
